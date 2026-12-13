@@ -2,7 +2,7 @@
 
 按镜头权重分配时长，生成含景别、运镜、动作和连续性约束的镜头表。
 
-[打开工具](https://modb-api.github.io/ai-video-prompt-generator/) · [English](README.en.md) · [ModbAPI 模型和价格](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=ai-video-prompt-generator&utm_content=readme)
+[打开工具](https://kit.modbapi.com/ai-video-prompt-generator/) · [English](README.en.md) · [ModbAPI 模型和价格](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=ai-video-prompt-generator&utm_content=readme)
 
 ## 示例
 
@@ -16,4 +16,4 @@
 
 ## 配套资源
 
-[模型指南](https://modb-api.github.io/ai-model-guide/) · [Seedance 2.0 与 2.5：20 秒短片怎么拆？](https://modb-api.github.io/ai-model-guide/guide-seedance-length.html) · [seedance2.0](https://modb-api.github.io/ai-model-guide/seedance2.0.html) · [seedance2.5](https://modb-api.github.io/ai-model-guide/seedance2.5.html) · [Seedance API · 分镜工作台](https://modb-api.github.io/seedance-api/) · [SRT 字幕校时器 · Subtitle Timing Editor](https://modb-api.github.io/srt-timing-editor/)
+[模型指南](https://guide.modbapi.com/) · [Seedance 2.0 与 2.5：20 秒短片怎么拆？](https://guide.modbapi.com/guide-seedance-length.html) · [seedance2.0](https://guide.modbapi.com/seedance2.0.html) · [seedance2.5](https://guide.modbapi.com/seedance2.5.html) · [Seedance API · 分镜工作台](https://kit.modbapi.com/seedance-api/) · [SRT 字幕校时器 · Subtitle Timing Editor](https://kit.modbapi.com/srt-timing-editor/)
