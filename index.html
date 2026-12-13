@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>视频分镜提示词生成器 · Video shot planner | ModbAPI</title>
+    <meta
+      name="description"
+      content="按镜头权重分配时长，生成含景别、运镜、动作和连续性约束的镜头表。"
+    />
+    <link
+      rel="canonical"
+      href="https://modb-api.github.io/ai-video-prompt-generator/"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="视频分镜提示词生成器" />
+    <meta
+      property="og:description"
+      content="按镜头权重分配时长，生成含景别、运镜、动作和连续性约束的镜头表。"
+    />
+    <meta
+      property="og:url"
+      content="https://modb-api.github.io/ai-video-prompt-generator/"
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Video shot planner" />
+    <meta
+      name="twitter:description"
+      content="按镜头权重分配时长，生成含景别、运镜、动作和连续性约束的镜头表。"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "视频分镜提示词生成器",
+        "alternateName": "Video shot planner",
+        "description": "按镜头权重分配时长，生成含景别、运镜、动作和连续性约束的镜头表。",
+        "url": "https://modb-api.github.io/ai-video-prompt-generator/",
+        "inLanguage": "zh-CN",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "isAccessibleForFree": true
+      }
+    </script>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <a href="https://modb-api.github.io/ai-model-guide/"
+          ><b>M</b> ModbAPI　/　工具 22</a
+        ><a href="https://github.com/Modb-API/ai-video-prompt-generator"
+          >GitHub ↗</a
+        >
+      </nav>
+      <header>
+        <small>VIDEO SHOT PLANNER</small>
+        <h1>视频分镜提示词生成器</h1>
+        <p>按镜头权重分配时长，生成含景别、运镜、动作和连续性约束的镜头表。</p>
+      </header>
+      <section>
+        <form>
+          <label
+            >主体与地点<textarea rows="2" maxlength="20000" required>
+蓝色纸船，雨后的石桥</textarea></label
+          ><label
+            >总时长（秒）<input
+              type="number"
+              value="12"
+              min="1"
+              max="600"
+              step="1"
+              required /></label
+          ><label
+            >画幅<select>
+              <option>16:9</option>
+              <option>9:16</option>
+              <option>1:1</option>
+              <option>2.39:1</option>
+            </select></label
+          ><label
+            >每行：权重 | 景别 | 运镜 | 动作<textarea
+              rows="4"
+              maxlength="20000"
+              required
+            >
+1 | 远景 | 固定 | 纸船漂入画面
+2 | 近景 | 低位跟拍 | 船头穿过桥洞
+1 | 全景 | 缓慢拉远 | 水面映出天空</textarea>
+          </label>
+          <div class="actions"><button type="reset">恢复示例</button></div>
+        </form>
+        <aside>
+          <div class="actions">
+            <small>结果预览</small><button id="copy">复制结果</button>
+          </div>
+          <h2 id="headline" aria-live="polite"></h2>
+          <pre id="output"></pre>
+          <p id="tip"></p>
+          <span id="status" role="status"></span>
+        </aside>
+      </section>
+      <article>
+        <div>
+          <h2>用示例核对结果</h2>
+          <p>
+            总长 12 秒，三个镜头的权重为 1、2、1，得到 3 秒、6 秒、3
+            秒。若不能整除，按累计比例取整，结尾对齐总长。
+          </p>
+        </div>
+        <div>
+          <h2>使用要点</h2>
+          <p>
+            每个镜头至少分到一秒。统一主体、运动方向和光线；镜头表用于创作规划，提交前请核对所选模型的时长和画幅。
+          </p>
+        </div>
+      </article>
+      <h2>配套工具与教程</h2>
+      <div class="links">
+        <a href="https://modb-api.github.io/ai-model-guide/">模型指南 ↗</a
+        ><a
+          href="https://modb-api.github.io/ai-model-guide/guide-seedance-length.html"
+          >Seedance 2.0 与 2.5：20 秒短片怎么拆？ ↗</a
+        ><a href="https://modb-api.github.io/ai-model-guide/seedance2.0.html"
+          >seedance2.0 ↗</a
+        ><a href="https://modb-api.github.io/ai-model-guide/seedance2.5.html"
+          >seedance2.5 ↗</a
+        ><a href="https://modb-api.github.io/seedance-api/"
+          >Seedance API · 分镜工作台 ↗</a
+        ><a href="https://modb-api.github.io/srt-timing-editor/"
+          >SRT 字幕校时器 · Subtitle Timing Editor ↗</a
+        >
+      </div>
+      <footer>
+        <span>本地计算，输入内容不会上传。</span
+        ><a
+          href="https://modbapi.com/zh/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=ai-video-prompt-generator&amp;utm_content=tool"
+          >在 ModbAPI 核对模型和定价 ↗</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>

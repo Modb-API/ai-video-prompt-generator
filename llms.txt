@@ -1,0 +1,11 @@
+# 视频分镜提示词生成器 / Video shot planner
+
+> 按镜头权重分配时长，生成含景别、运镜、动作和连续性约束的镜头表。
+
+总长 12 秒，三个镜头的权重为 1、2、1，得到 3 秒、6 秒、3 秒。若不能整除，按累计比例取整，结尾对齐总长。
+
+Plan a sequence using relative shot weights. A 1:2:1 split for 12 seconds yields 3, 6 and 3 seconds; the last cut lands on the requested duration.
+
+[Tool](https://modb-api.github.io/ai-video-prompt-generator/) · [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=ai-video-prompt-generator&utm_content=llms)
+
+[模型指南](https://modb-api.github.io/ai-model-guide/) · [Seedance 2.0 与 2.5：20 秒短片怎么拆？](https://modb-api.github.io/ai-model-guide/guide-seedance-length.html) · [seedance2.0](https://modb-api.github.io/ai-model-guide/seedance2.0.html) · [seedance2.5](https://modb-api.github.io/ai-model-guide/seedance2.5.html) · [Seedance API · 分镜工作台](https://modb-api.github.io/seedance-api/) · [SRT 字幕校时器 · Subtitle Timing Editor](https://modb-api.github.io/srt-timing-editor/)
